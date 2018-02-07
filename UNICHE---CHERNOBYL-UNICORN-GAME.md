@@ -1,3 +1,5 @@
+Check out [HERE](http://uniche-beta.herokuapp.com/)!
+
 You can download the game via link:
 [CLICK HERE TO DOWNLOAD](https://drive.google.com/drive/folders/10cb9VtDa9q9M27iKBFM0r4MwOYn8vu9H)
 
